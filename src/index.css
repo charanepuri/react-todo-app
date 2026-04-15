@@ -1,0 +1,90 @@
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Styling */
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+h3 {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Input Field */
+input.form-control {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Buttons */
+button {
+  border-radius: 10px !important;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Task List */
+.list-group-item {
+  border-radius: 10px;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for tasks */
+.list-group-item:hover {
+  background-color: #f8f9fa;
+  transform: scale(1.02);
+}
+
+/* Completed Task */
+.completed-task {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Checkbox Styling */
+.form-check-input {
+  cursor: pointer;
+}
+
+/* Footer Section */
+.card span {
+  font-weight: 500;
+}
+
+/* Clear All Button */
+.btn-outline-danger {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .card {
+    width: 90% !important;
+  }
+}
